@@ -59,7 +59,26 @@ Açılan sayfada **Assets** altındaki `WiseApp_..._x64-setup.exe` dosyasını i
 
 ## Kaynaklar ve teşekkür
 
-GB fiyatları [KnightPin](https://knightpin.com)'den, Knight Online eşya ve mob bilgileri [korehberi.com](https://korehberi.com)'dan, Knight Online etkinlik ve yama bilgileri NTTGame Türkiye'den, Rise Online bilgileri [riseonlineworld.com](https://www.riseonlineworld.com) ve resmi forumdan alınır. Topluluk rehberlerinden derlenen öneriler uygulamada kaynağıyla gösterilir.
+WiseApp'teki bilgiler aşağıdaki sitelerden derlendi. Uygulamada her kayıt kaynağını ve tarihini gösterir; yayıncının açıklamadığı değerler (drop oranları, eşya ve mob statları gibi) boş bırakılır, uydurulmaz.
+
+**Knight Online**
+- [NTTGame Türkiye](https://www.nttgame.com/knight/tr): yama notları, mevsimlik etkinlikler, Davranış Kuralları (Oyun Kuralları sayfası).
+- [korehberi.com](https://korehberi.com): moblar, spawn noktaları, boss süreleri, görevler. Eşyalar, takılar ve cospre: [wiki.korehberi.com](https://wiki.korehberi.com).
+- [knightonlinerehber.net](https://knightonlinerehber.net): EXP tablosu, NPC'ler ve koordinatlar, silah tabloları, sınıf ve skill rehberleri, takı basma.
+- [KnightPin](https://knightpin.com): canlı GB fiyatları (herkese açık API) ve İlan Pazarı'ndaki ilanlar (sitenin izniyle).
+- Upgrade oranları: gamesfrm.com, worldofknight.org ve knightpin.com; resmi değiller, uygulamada hangisinin kullanılacağını sen seçersin.
+- Etkinlik saatleri ve farm önerileri: Türkçe topluluk rehberleri, her öneri uygulamada kaynağıyla.
+
+**Rise Online World**
+- [riseonlineworld.com](https://www.riseonlineworld.com): etkinlik takvimi, yaratık listesi, yama notları ve duyurular, sıralamalar, Oyun Kuralları ve Ceza Sistemi.
+- [Resmi forum](https://forum.riseonlineworld.com): eşya listeleri, boss ve zindan rehberleri, skill ve build rehberleri, meslek rehberleri.
+- [riserehberi.com](https://riserehberi.com/rise-online): görevler, meslekler ve tarifler, haritalar, takı setleri, sınıf rehberleri, Narun Tower ile Rise mob ve eşya listesi. **Site sahibinin izniyle kullanılıyor; teşekkürler!**
+- [Sonteklif](https://sonteklif.com): İlan Pazarı'ndaki ilanlar (sitenin izniyle).
+
+**Diğer**
+- [Twitch](https://www.twitch.tv): Yayıncılar sayfası, senin oluşturduğun Twitch uygulamasıyla.
+
+Bilgilerini paylaşmamıza izin veren site sahiplerine ve rehberleri yazan oyunculara teşekkürler.
 
 WiseApp bağımsız bir hayran projesidir; NTTGame, Knight Online ya da Rise Online World ile bir bağlantısı yoktur. Oyun adları ve içerikleri sahiplerine aittir.
 

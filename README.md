@@ -24,6 +24,7 @@ Açılan sayfada **Assets** altındaki `WiseApp_..._x64-setup.exe` dosyasını i
 - **Rise Rehberi:** Zindanlar (seviye ve hak bilgileri), meslekler ve Grandmaster hesabı, resmi rehberlere bağlantılar.
 - **Sıralamalar:** Resmi sıralamalarda karakterini ve klanını takip et; sıra değişince haber al.
 - **Zindan günlüğü:** Koşularını yaz, kendi drop oranlarını gör. Zindan hakları 12:00 sıfırlamasıyla hatırlatılır.
+- **Moblar ve Eşyalar:** 214 mob ve 961 eşya; Narun Tower katları, harita yaratıkları, üretim tarifleri ve malzemeleri, Holy ve Red Dragon silahları. Her eşyada onu düşüren moblar ve nereden çıktığı yazar.
 - **Etkinlikler:** Crystal Fortress War, Blood Valley, iki haftada bir olan Castle Defence War ve Titan's Arena dahil.
 
 **İkisinde de**
@@ -32,6 +33,7 @@ Açılan sayfada **Assets** altındaki `WiseApp_..._x64-setup.exe` dosyasını i
 - **Overlay ve hızlı kayıt:** Oyunun üstünde sayaçlar (Ctrl+Shift+O), oyundayken drop ve satış kaydı (Ctrl+Shift+D).
 - **Yayıncılar:** Twitch'te o oyunu oynayan yayıncılar; yayını uygulamanın içinde izle, takip ettiğin biri yayına başlayınca haber al.
 - **Klan:** Üyeler, savaşlar ve bir gecenin droplarını paylara göre bölen Pay dağıtımı.
+- **Oyun Kuralları:** İki oyunun resmi kuralları ve ceza basamakları kısa özet olarak, aranabilir, resmi sayfalara bağlantıyla.
 - **Telefon görünümü:** Sayaçlar ve süreler evdeki ağda telefonunda.
 - **Otomatik güncelleme:** Yeni sürüm çıkınca uygulama kendini günceller.
 

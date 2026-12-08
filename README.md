@@ -17,8 +17,11 @@ Açılan sayfada **Assets** altındaki `WiseApp_..._x64-setup.exe` dosyasını i
 - **Savaş Takvimi ve Boss Sayacı:** Chaos, BDW, Juraid, Bifrost, Lunar War ve diğerleri Türkiye saatiyle; başlamadan önce bildirim ve sesli uyarı.
 - **Farm ve Yatırım Rehberi:** Seviyene ve sınıfına göre farm noktaları, baskın riski, saatlik kazancın güncel GB kuruyla TL karşılığı; her önerinin kaynağı yanında.
 - **Farm Planlayıcı, Upgrade Simülatörü, Hesaplayıcılar:** Kendi ölçtüğün sayılarla noktaları karşılaştır, yükseltme maliyetini ve kendi tuttuğun oranları gör.
+- **Npoint hesabı:** Power Up Store'daki bir eşya kaç liraya geliyor, aynısını pazardan Noah ile almak daha mı ucuz; aldığın paketi bir kez yazman yeter.
 - **GB Fiyatları ve İlan Pazarı:** KnightPin'in canlı GB fiyatları, fiyat alarmları, ilanları tek yerde karşılaştırma.
 - **Veritabanı:** Moblar ve droplar, dünya haritası, görevler, NPC'ler, eşyalar.
+- **Eski Sunucular:** Yalnızca Zero, Dryads, Destan, Minark ve Oreads'te olan içerikler (Krowaz, Juraid, Bifrost, Draki Kulesi ve diğerleri). Atlas, Oracle, Luna ya da Carnac'taysan sende neyin olmadığını gösterir; NTTGame bir şeyi açınca kendin işaretlersin, takvim de ona göre değişir.
+- **Pet ve Madencilik:** Pet nasıl alınır, beslenir ve hangi seviyede hangi skilli açar; kazmalar, maden NPC'leri ve madenle yapılan EXP görevleri; balık tutma.
 
 **Rise Online World**
 - **Rise Rehberi:** Zindanlar (seviye ve hak bilgileri), meslekler ve Grandmaster hesabı, resmi rehberlere bağlantılar.
@@ -26,6 +29,7 @@ Açılan sayfada **Assets** altındaki `WiseApp_..._x64-setup.exe` dosyasını i
 - **Zindan günlüğü:** Koşularını yaz, kendi drop oranlarını gör. Zindan hakları 12:00 sıfırlamasıyla hatırlatılır.
 - **Moblar ve Eşyalar:** 214 mob ve 961 eşya; Narun Tower katları, harita yaratıkları, üretim tarifleri ve malzemeleri, Holy ve Red Dragon silahları. Her eşyada onu düşüren moblar ve nereden çıktığı yazar.
 - **Etkinlikler:** Crystal Fortress War, Blood Valley, iki haftada bir olan Castle Defence War ve Titan's Arena dahil.
+- **Party, Farm Planlayıcı ve Hesaplayıcılar:** Rise sınıflarına göre partide eksik kalan işler, seviyene uygun haritalar ve oradaki yaratıklar, seviye ve Battle Point hesabı.
 
 **İkisinde de**
 - **Karakterler, Hedefler, Macera Günlüğü:** Seviye, para ve puan geçmişi; hedefe kalan tahmini süre.
@@ -33,6 +37,7 @@ Açılan sayfada **Assets** altındaki `WiseApp_..._x64-setup.exe` dosyasını i
 - **Overlay ve hızlı kayıt:** Oyunun üstünde sayaçlar (Ctrl+Shift+O), oyundayken drop ve satış kaydı (Ctrl+Shift+D).
 - **Yayıncılar:** Twitch'te o oyunu oynayan yayıncılar; yayını uygulamanın içinde izle, takip ettiğin biri yayına başlayınca haber al.
 - **Klan:** Üyeler, savaşlar ve bir gecenin droplarını paylara göre bölen Pay dağıtımı.
+- **Pazar Takibi:** Alış satış fiyatlarını kaydet, alarm kur. Toplu ekle ile bir fiyat listesini yapıştırıp hepsini birden kaydedebilirsin.
 - **Oyun Kuralları:** İki oyunun resmi kuralları ve ceza basamakları kısa özet olarak, aranabilir, resmi sayfalara bağlantıyla.
 - **Telefon görünümü:** Sayaçlar ve süreler evdeki ağda telefonunda.
 - **Otomatik güncelleme:** Yeni sürüm çıkınca uygulama kendini günceller.
@@ -64,9 +69,9 @@ Açılan sayfada **Assets** altındaki `WiseApp_..._x64-setup.exe` dosyasını i
 WiseApp'teki bilgiler aşağıdaki sitelerden derlendi. Uygulamada her kayıt kaynağını ve tarihini gösterir; yayıncının açıklamadığı değerler (drop oranları, eşya ve mob statları gibi) boş bırakılır, uydurulmaz.
 
 **Knight Online**
-- [NTTGame Türkiye](https://www.nttgame.com/knight/tr): yama notları, mevsimlik etkinlikler, Davranış Kuralları (Oyun Kuralları sayfası).
-- [korehberi.com](https://korehberi.com): moblar, spawn noktaları, boss süreleri, görevler. Eşyalar, takılar ve cospre: [wiki.korehberi.com](https://wiki.korehberi.com).
-- [knightonlinerehber.net](https://knightonlinerehber.net): EXP tablosu, NPC'ler ve koordinatlar, silah tabloları, sınıf ve skill rehberleri, takı basma.
+- [NTTGame Türkiye](https://www.nttgame.com/knight/tr): yama notları, mevsimlik etkinlikler, yeni sunucu özellikleri (Eski Sunucular sayfası), Davranış Kuralları (Oyun Kuralları sayfası), premium paketlerinin Npoint fiyatları.
+- [korehberi.com](https://korehberi.com): moblar, spawn noktaları, boss süreleri, görevler, pet rehberi. Eşyalar, takılar ve cospre: [wiki.korehberi.com](https://wiki.korehberi.com).
+- [knightonlinerehber.net](https://knightonlinerehber.net): EXP tablosu, NPC'ler ve koordinatlar, silah tabloları, sınıf ve skill rehberleri, takı basma, madencilik ve balık tutma, Krowaz ve sunucu farkları.
 - [KnightPin](https://knightpin.com): canlı GB fiyatları (herkese açık API) ve İlan Pazarı'ndaki ilanlar (sitenin izniyle).
 - Upgrade oranları: gamesfrm.com, worldofknight.org ve knightpin.com; resmi değiller, uygulamada hangisinin kullanılacağını sen seçersin.
 - Etkinlik saatleri ve farm önerileri: Türkçe topluluk rehberleri, her öneri uygulamada kaynağıyla.
